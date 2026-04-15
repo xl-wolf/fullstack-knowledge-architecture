@@ -1,0 +1,100 @@
+No,Category,Issue,Platform,Description,Do,Don't,Code Example Good,Code Example Bad,Severity
+1,导航（Navigation）,平滑滚动（Smooth Scroll）,网络（Web）,锚链接应平滑滚动到目标部分（Anchor links should scroll smoothly to target section）,使用scroll-behavior：在html元素上平滑,直接跳转，无需过渡,html { scroll-behavior: smooth; },<a href='#section'> without CSS,高
+2,导航（Navigation）,粘性导航（Sticky Navigation）,网络（Web）,固定导航不应遮挡内容（Fixed nav should not obscure content）,将 padding-top 添加到正文等于导航高度,让导航重叠第一部分内容,pt-20 (if nav is h-20),No padding compensation,中等
+3,导航（Navigation）,活动状态（Active State）,全部（All）,当前页面/部分应以视觉方式指示（Current page/section should be visually indicated）,用颜色/下划线突出显示活动导航项,当前位置没有视觉反馈,text-primary border-b-2,All links same style,中等
+4,导航（Navigation）,返回按钮（Back Button）,手机（Mobile）,用户期望按预期恢复工作（Users expect back to work predictably）,正确保存导航历史记录,破坏浏览器/应用程序后退按钮行为,history.pushState(),location.replace(),高
+5,导航（Navigation）,深层链接（Deep Linking）,全部（All）,URL 应反映共享的当前状态（URLs should reflect current state for sharing）,更新状态/视图更改的 URL,动态内容的静态 URL,Use query params or hash,Single URL for all states,中等
+6,导航（Navigation）,面包屑（Breadcrumbs）,网络（Web）,显示用户在站点层次结构中的位置（Show user location in site hierarchy）,用于深度超过 3 层的站点,用于平坦的 single-level 场地,Home > Category > Product,Only on deep nested pages,低
+7,动画（Animation）,过度运动（Excessive Motion）,全部（All）,太多的动画会导致分心和晕车（Too many animations cause distraction and motion sickness）,每个视图最多动画 1-2 个关键元素,为所有移动的东西制作动画,Single hero animation,animate-bounce on 5+ elements,高
+8,动画（Animation）,持续时间计时（Duration Timing）,全部（All）,动画应该反应灵敏而不是迟缓（Animations should feel responsive not sluggish）,micro-interactions 使用 150-300ms,对于 UI 使用超过 500ms 的动画,transition-all duration-200,duration-1000,中等
+9,动画（Animation）,减少运动（Reduced Motion）,全部（All）,尊重用户的运动偏好（Respect user's motion preferences）,检查prefers-reduced-motion媒体查询,忽略辅助功能运动设置,@media (prefers-reduced-motion: reduce),No motion query check,高
+10,动画（Animation）,加载状态（Loading States）,全部（All）,在异步操作期间显示反馈（Show feedback during async operations）,使用骨架屏幕或旋转器,让 UI 冻结且没有反馈,animate-pulse skeleton,Blank screen while loading,高
+11,动画（Animation）,悬停与点击（Hover vs Tap）,全部（All）,悬停效果在触摸设备上不起作用（Hover effects don't work on touch devices）,使用点击/点击进行主要交互,仅依靠悬停来执行重要操作,onClick handler,onMouseEnter only,高
+12,动画（Animation）,连续动画（Continuous Animation）,全部（All）,无限的动画会分散注意力（Infinite animations are distracting）,仅用于加载指示器,用于装饰元素,animate-spin on loader,animate-bounce on icons,中等
+13,动画（Animation）,转变绩效（Transform Performance）,网络（Web）,某些 CSS 属性会触发昂贵的重绘（Some CSS properties trigger expensive repaints）,使用动画的变换和不透明度,动画宽度/高度/顶部/左侧属性,transform: translateY(),top: 10px animation,中等
+14,动画（Animation）,缓动函数（Easing Functions）,全部（All）,线性运动感觉像机器人（Linear motion feels robotic）,进入时使用 ease-out 退出时使用 ease-in,使用线性进行 UI 转换,ease-out,linear,低
+15,布局（Layout）,Z-Index 管理（Z-Index Management）,网络（Web）,堆叠上下文冲突导致元素隐藏（Stacking context conflicts cause hidden elements）,定义z-index刻度系统（10 20 30 50）,使用任意大的 z-index 值,z-10 z-20 z-50,z-[9999],高
+16,布局（Layout）,溢出隐藏（Overflow Hidden）,网络（Web）,隐藏的溢出可以剪辑重要内容（Hidden overflow can clip important content）,测试容器内的所有内容,盲目适用overflow-hidden,overflow-auto with scroll,overflow-hidden truncating content,中等
+17 号,布局（Layout）,固定定位（Fixed Positioning）,网络（Web）,固定元素可能重叠或无法访问（Fixed elements can overlap or be inaccessible）,考虑安全区域和其他固定元素,不小心堆叠多个固定元素,Fixed nav + fixed bottom with gap,Multiple overlapping fixed elements,中等
+18,布局（Layout）,堆叠上下文（Stacking Context）,网络（Web）,新的堆栈上下文重置 z-index（New stacking contexts reset z-index）,了解是什么创建了新的堆叠上下文,期望 z-index 能够跨上下文工作,Parent with z-index isolates children,z-index: 9999 not working,中等
+19,布局（Layout）,内容跳跃（Content Jumping）,网络（Web）,内容加载时的布局变化令人不舒服（Layout shift when content loads is jarring）,为异步内容预留空间,让图像/内容推动布局,aspect-ratio or fixed height,No dimensions on images,高
+20,布局（Layout）,视口单位（Viewport Units）,网络（Web）,100vh 在移动浏览器上可能会出现问题（100vh can be problematic on mobile browsers）,使用 dvh 或移动浏览器 chrome 的帐户,对 full-screen 移动布局使用 100vh,min-h-dvh or min-h-screen,h-screen on mobile,中等
+21,布局（Layout）,集装箱宽度（Container Width）,网络（Web）,内容太宽难以阅读（Content too wide is hard to read）,文本内容限制 max-width (65-75ch),让文本跨越整个视口宽度,max-w-prose or max-w-3xl,Full width paragraphs,中等
+22,触摸（Touch）,触摸目标尺寸（Touch Target Size）,手机（Mobile）,小按钮很难准确点击（Small buttons are hard to tap accurately）,最小 44x44px 触摸目标,微小的可点击区域,min-h-[44px] min-w-[44px],w-6 h-6 buttons,高
+23,触摸（Touch）,触摸间距（Touch Spacing）,手机（Mobile）,相邻触摸目标需要足够的间距（Adjacent touch targets need adequate spacing）,触摸目标之间的最小间隙为 8 像素,紧密包装的可点击元素,gap-2 between buttons,gap-0 or gap-1,中等
+24,触摸（Touch）,手势冲突（Gesture Conflicts）,手机（Mobile）,自定义手势可能与系统冲突（Custom gestures can conflict with system）,避免在主要内容上水平滑动,覆盖系统手势,Vertical scroll primary,Horizontal swipe carousel only,中等
+25,触摸（Touch）,点击延迟（Tap Delay）,手机（Mobile）,300ms 的点击延迟感觉滞后（300ms tap delay feels laggy）,使用 touch-action CSS 或 fastclick,默认移动点击处理,touch-action: manipulation,No touch optimization,中等
+26,触摸（Touch）,拉动刷新（Pull to Refresh）,手机（Mobile）,意外刷新令人沮丧（Accidental refresh is frustrating）,不需要的地方禁用,默认情况下在所有地方启用,overscroll-behavior: contain,Default overscroll,低
+27,触摸（Touch）,触觉反馈（Haptic Feedback）,手机（Mobile）,触觉反馈改善交互感觉（Tactile feedback improves interaction feel）,用于确认和重要行动,过度使用振动反馈,navigator.vibrate(10),Vibrate on every tap,低
+28,互动（Interaction）,焦点状态（Focus States）,全部（All）,键盘用户需要可见的焦点指示器（Keyboard users need visible focus indicators）,在交互元素上使用可见的对焦环,移除焦点轮廓而不更换,focus:ring-2 focus:ring-blue-500,outline-none without alternative,高
+29,互动（Interaction）,悬停状态（Hover States）,网络（Web）,交互元素的视觉反馈（Visual feedback on interactive elements）,更改光标并添加微妙的视觉变化,可点击元素没有悬停反馈,hover:bg-gray-100 cursor-pointer,No hover style,中等
+30,互动（Interaction）,活跃状态（Active States）,全部（All）,按下/点击时显示即时反馈（Show immediate feedback on press/click）,添加按下/活动状态视觉变化,交互过程中无反馈,active:scale-95,No active state,中等
+31,互动（Interaction）,残疾人国家（Disabled States）,全部（All）,清楚地标明non-interactive元素（Clearly indicate non-interactive elements）,降低不透明度并更改光标,混淆禁用状态和正常状态,opacity-50 cursor-not-allowed,Same style as enabled,中等
+32,互动（Interaction）,加载按钮（Loading Buttons）,全部（All）,防止异步操作期间重复提交（Prevent double submission during async actions）,禁用按钮并显示加载状态,处理过程中允许多次点击,disabled={loading} spinner,Button clickable while loading,高
+33,互动（Interaction）,错误反馈（Error Feedback）,全部（All）,用户需要知道何时出现故障（Users need to know when something fails）,在问题附近显示清晰的错误消息,无反馈的无声故障,Red border + error message,No indication of error,高
+34,互动（Interaction）,成功反馈（Success Feedback）,全部（All）,向用户确认操作成功（Confirm successful actions to users）,显示成功消息或视觉变化,没有确认已完成的操作,Toast notification or checkmark,Action completes silently,中等
+35,互动（Interaction）,确认对话框（Confirmation Dialogs）,全部（All）,防止意外破坏行为（Prevent accidental destructive actions）,删除前确认/不可逆操作,删除而不确认,Are you sure modal,Direct delete on click,高
+36,无障碍（Accessibility）,色彩对比（Color Contrast）,全部（All）,文本必须在背景下可读（Text must be readable against background）,普通文本的最小比例为 4.5:1,低对比度文本,#333 on white (7:1),#999 on white (2.8:1),高
+37,无障碍（Accessibility）,仅颜色（Color Only）,全部（All）,不要仅通过颜色传达信息（Don't convey information by color alone）,除了颜色之外还使用图标/文本,红色/绿色仅表示错误/成功,Red text + error icon,Red border only for error,高
+38,无障碍（Accessibility）,替代文本（Alt Text）,全部（All）,图像需要替代文本（Images need text alternatives）,有意义的图像的描述性替代文本,alt 属性为空或缺失,alt='Dog playing in park',alt='' for content images,高
+39,无障碍（Accessibility）,标题层次结构（Heading Hierarchy）,网络（Web）,屏幕阅读器使用标题进行导航（Screen readers use headings for navigation）,使用连续的标题级别 h1-h6,跳过标题级别或滥用样式,h1 then h2 then h3,h1 then h4,中等
+40,无障碍（Accessibility）,咏叹调标签（ARIA Labels）,全部（All）,交互元素需要易于理解的名称（Interactive elements need accessible names）,为 icon-only 按钮添加 aria-label,没有标签的图标按钮,aria-label='Close menu',<button><Icon/></button>,高
+41,无障碍（Accessibility）,键盘导航（Keyboard Navigation）,网络（Web）,所有功能均可通过键盘访问（All functionality accessible via keyboard）,Tab 键顺序与视觉顺序一致,键盘陷阱或不合逻辑的 Tab 键顺序,tabIndex for custom order,Unreachable elements,高
+42,无障碍（Accessibility）,屏幕阅读器（Screen Reader）,全部（All）,大声朗读时内容应该有意义（Content should make sense when read aloud）,正确使用语义 HTML 和 ARIA,没有语义的 Div soup,<nav> <main> <article>,<div> for everything,中等
+43,无障碍（Accessibility）,表单标签（Form Labels）,全部（All）,输入必须有关联的标签（Inputs must have associated labels）,使用标签来表示属性或换行输入,Placeholder-only 输入,<label for='email'>,placeholder='Email' only,高
+44,无障碍（Accessibility）,错误信息（Error Messages）,全部（All）,必须公布错误消息（Error messages must be announced）,使用 aria-live 或 role=alert 来处理错误,Visual-only错误指示,role='alert',Red border only,高
+45,无障碍（Accessibility）,跳过链接（Skip Links）,网络（Web）,允许键盘用户跳过导航（Allow keyboard users to skip navigation）,提供跳至主要内容链接,nav-heavy 页面上没有跳过链接,Skip to main content link,100 tabs to reach content,中等
+46,性能（Performance）,图像优化（Image Optimization）,全部（All）,大图片页面加载速度慢（Large images slow page load）,使用适当的尺寸和格式 (WebP),未优化的 full-size 图像,srcset with multiple sizes,4000px image for 400px display,高
+47,性能（Performance）,延迟加载（Lazy Loading）,全部（All）,根据需要加载内容（Load content as needed）,延迟加载 below-fold 图像和内容,预先加载所有内容,loading='lazy',All images eager load,中等
+48,性能（Performance）,代码分割（Code Splitting）,网络（Web）,大捆绑包初始加载速度较慢（Large bundles slow initial load）,按路线/功能拆分代码,单件大捆,dynamic import(),All code in main bundle,中等
+49,性能（Performance）,缓存（Caching）,网络（Web）,重复访问应该很快（Repeat visits should be fast）,设置适当的缓存头,无缓存策略,Cache-Control headers,Every request hits server,中等
+50,性能（Performance）,字体加载（Font Loading）,网络（Web）,Web 字体可能会阻止渲染（Web fonts can block rendering）,使用font-display交换或可选,字体加载期间文本不可见,font-display: swap,FOIT (Flash of Invisible Text),中等
+51,性能（Performance）,第三方脚本（Third Party Scripts）,网络（Web）,外部脚本可能会阻止渲染（External scripts can block rendering）,异步/延迟加载 non-critical 脚本,同步third-party脚本,async or defer attribute,<script src='...'> in head,中等
+52,性能（Performance）,捆绑尺寸（Bundle Size）,网络（Web）,大型 JavaScript 会减慢交互速度（Large JavaScript slows interaction）,监控并最小化捆绑包大小,忽略捆绑包大小的增长,Bundle analyzer,No size monitoring,中等
+53,性能（Performance）,渲染阻塞（Render Blocking）,网络（Web）,CSS/JS 可以阻止第一次绘制（CSS/JS can block first paint）,内联关键 CSS 延迟 non-critical,大型阻塞 CSS 文件,Critical CSS inline,All CSS in head,中等
+54,表格（Forms）,输入标签（Input Labels）,全部（All）,每个输入都需要一个可见的标签（Every input needs a visible label）,始终在输入上方或旁边显示标签,占位符作为唯一标签,<label>Email</label><input>,placeholder='Email' only,高
+55,表格（Forms）,错误放置（Error Placement）,全部（All）,错误应该出现在问题附近（Errors should appear near the problem）,在相关输入下方显示错误,表单顶部的单个错误消息,Error under each field,All errors at form top,中等
+56,表格（Forms）,内联验证（Inline Validation）,全部（All）,根据用户类型或模糊进行验证（Validate as user types or on blur）,验证大多数字段的模糊情况,仅在提交时验证,onBlur validation,Submit-only validation,中等
+57,表格（Forms）,输入类型（Input Types）,全部（All）,使用适当的输入类型（Use appropriate input types）,使用电子邮件、电话号码、网址等,一切皆可文本输入,type='email',type='text' for email,中等
+58,表格（Forms）,自动填充支持（Autofill Support）,网络（Web）,帮助浏览器正确自动填充（Help browsers autofill correctly）,正确使用自动完成属性,阻止或忽略自动填充,autocomplete='email',autocomplete='off' everywhere,中等
+59,表格（Forms）,所需指标（Required Indicators）,全部（All）,清楚地标记必填字段（Mark required fields clearly）,使用星号或（必需）文本,没有指示必填字段,* required indicator,Guess which are required,中等
+60,表格（Forms）,密码可见性（Password Visibility）,全部（All）,让用户在输入时看到密码（Let users see password while typing）,切换显示/隐藏密码,没有可见性切换,Show/hide password button,Password always hidden,中等
+61,表格（Forms）,提交反馈（Submit Feedback）,全部（All）,确认表单提交状态（Confirm form submission status）,显示加载然后成功/错误状态,提交后无反馈,Loading -> Success message,Button click with no response,高
+62,表格（Forms）,输入可供性（Input Affordance）,全部（All）,输入应该看起来是交互式的（Inputs should look interactive）,使用不同的输入样式,看起来像纯文本的输入,Border/background on inputs,Borderless inputs,中等
+63,表格（Forms）,移动键盘（Mobile Keyboards）,手机（Mobile）,显示适合输入类型的键盘（Show appropriate keyboard for input type）,使用 inputmode 属性,所有输入的默认键盘,inputmode='numeric',Text keyboard for numbers,中等
+64,反应灵敏（Responsive）,移动优先（Mobile First）,网络（Web）,针对移动设备进行设计，然后针对更大的设备进行增强（Design for mobile then enhance for larger）,从移动样式开始，然后添加断点,Desktop-first 导致移动问题,Default mobile + md: lg: xl:,Desktop default + max-width queries,中等
+65,反应灵敏（Responsive）,断点测试（Breakpoint Testing）,网络（Web）,在所有常见屏幕尺寸上进行测试（Test at all common screen sizes）,测试于 320 375 414 768 1024 1440,仅在您的设备上进行测试,Multiple device testing,Single device development,中等
+66,反应灵敏（Responsive）,触摸友好（Touch Friendly）,网络（Web）,移动布局需要 touch-sized 目标（Mobile layouts need touch-sized targets）,增加移动设备上的触摸目标,手机上同样的小按钮,Larger buttons on mobile,Desktop-sized targets on mobile,高
+67,反应灵敏（Responsive）,可读字体大小（Readable Font Size）,全部（All）,文本必须在所有设备上可读（Text must be readable on all devices）,移动设备上的正文至少为 16 像素,手机上的小文字,text-base or larger,text-xs for body text,高
+68,反应灵敏（Responsive）,视口元（Viewport Meta）,网络（Web）,设置移动设备的视口（Set viewport for mobile devices）,使用宽度=device-width initial-scale=1,视口缺失或不正确,<meta name='viewport'...>,No viewport meta tag,高
+69,反应灵敏（Responsive）,水平滚动（Horizontal Scroll）,网络（Web）,避免水平滚动（Avoid horizontal scrolling）,确保内容适合视口宽度,内容比视口更宽,max-w-full overflow-x-hidden,Horizontal scrollbar on mobile,高
+70,反应灵敏（Responsive）,图像缩放（Image Scaling）,网络（Web）,图像应随容器缩放（Images should scale with container）,使用 max-width：图像上 100%,固定宽度图像溢出,max-w-full h-auto,width='800' fixed,中等
+71,反应灵敏（Responsive）,桌子处理（Table Handling）,网络（Web）,表格在移动设备上可能会溢出（Tables can overflow on mobile）,使用水平滚动或卡片布局,宽桌子打破布局,overflow-x-auto wrapper,Table overflows viewport,中等
+72,版式（Typography）,行高（Line Height）,全部（All）,适当的行高可提高可读性（Adequate line height improves readability）,正文使用 1.5-1.75,行高狭窄或过高,leading-relaxed (1.625),leading-none (1),中等
+73,版式（Typography）,线长（Line Length）,网络（Web）,长行很难阅读（Long lines are hard to read）,每行限制 65-75 个字符,Full-width 大屏幕上的文字,max-w-prose,Full viewport width text,中等
+74,版式（Typography）,字体大小比例（Font Size Scale）,全部（All）,一致的类型层次结构有助于扫描（Consistent type hierarchy aids scanning）,使用一致的模块化规模,随机字体大小,Type scale (12 14 16 18 24 32),Arbitrary sizes,中等
+75,版式（Typography）,字体加载（Font Loading）,网络（Web）,字体应该在没有布局变化的情况下加载（Fonts should load without layout shift）,使用后备字体预留空间,字体加载时布局发生变化,font-display: swap + similar fallback,No fallback font,中等
+76,版式（Typography）,对比可读性（Contrast Readability）,全部（All）,正文需要良好的对比度（Body text needs good contrast）,在浅色背景上使用深色文本,灰色背景上的灰色文本,text-gray-900 on white,text-gray-400 on gray-100,高
+77,版式（Typography）,标题清晰度（Heading Clarity）,全部（All）,标题应该从正文中脱颖而出（Headings should stand out from body）,明显的尺寸/重量差异,与正文类似的标题,Bold + larger size,Same size as body,中等
+78,反馈意见（Feedback）,加载指标（Loading Indicators）,全部（All）,等待期间显示系统状态（Show system status during waits）,显示操作的微调器/骨架 > 300 毫秒,加载时无反馈,Skeleton or spinner,Frozen UI,高
+79,反馈意见（Feedback）,空状态（Empty States）,全部（All）,当不存在内容时引导用户（Guide users when no content exists）,显示有用的消息和操作,空白的屏幕,No items yet. Create one!,Empty white space,中等
+80,反馈意见（Feedback）,错误恢复（Error Recovery）,全部（All）,帮助用户从错误中恢复（Help users recover from errors）,提供明确的后续步骤,错误无恢复路径,Try again button + help link,Error message only,中等
+81,反馈意见（Feedback）,进度指标（Progress Indicators）,全部（All）,显示 multi-step 进程的进度（Show progress for multi-step processes）,步骤指示器或进度条,没有进展迹象,Step 2 of 4 indicator,No step information,中等
+82,反馈意见（Feedback）,吐司通知（Toast Notifications）,全部（All）,non-critical 信息的瞬时消息（Transient messages for non-critical info）,3-5秒后Auto-dismiss,永远不会消失的吐司,Auto-dismiss toast,Persistent toast,中等
+83,反馈意见（Feedback）,确认信息（Confirmation Messages）,全部（All）,确认操作成功（Confirm successful actions）,简短的成功消息,沉默的成功,Saved successfully toast,No confirmation,中等
+84,内容（Content）,截断（Truncation）,全部（All）,优雅地处理长内容（Handle long content gracefully）,用省略号截断并扩展选项,溢出或损坏的布局,line-clamp-2 with expand,Overflow or cut off,中等
+85,内容（Content）,日期格式（Date Formatting）,全部（All）,使用 locale-appropriate 日期格式（Use locale-appropriate date formats）,使用相对日期或 locale-aware 日期,日期格式不明确,2 hours ago or locale format,01/02/03,低
+86,内容（Content）,数字格式（Number Formatting）,全部（All）,设置大数字的格式以提高可读性（Format large numbers for readability）,使用千位分隔符或缩写,长无格式数字,"1.2K or 1,234",1234567,低
+87,内容（Content）,占位符内容（Placeholder Content）,全部（All）,在开发过程中显示真实的占位符（Show realistic placeholders during dev）,使用真实的样本数据,他在哪里都很受欢迎,Real sample content,Lorem ipsum,低
+88,入职（Onboarding）,用户自由（User Freedom）,全部（All）,用户应该能够跳过教程（Users should be able to skip tutorials）,提供“跳过”和“后退”按钮,强制线性不可跳过的游览,Skip Tutorial button,Locked overlay until finished,中等
+89,搜索（Search）,自动完成（Autocomplete）,网络（Web）,帮助用户更快地找到结果（Help users find results faster）,将预测显示为用户类型,需要完整输入并输入,Debounced fetch + dropdown,No suggestions,中等
+90,搜索（Search）,没有结果（No Results）,网络（Web）,死胡同让用户感到沮丧（Dead ends frustrate users）,显示“无结果”和建议,空白屏幕或“0 个结果”,Try searching for X instead,No results found.,中等的
+91,数据输入（Data Entry）,批量操作（Bulk Actions）,网络（Web）,逐一编辑很繁琐（Editing one by one is tedious）,允许 multi-select 和批量编辑,仅单行操作,Checkbox column + Action bar,Repeated actions per row,低
+92,人工智能互动（AI Interaction）,免责声明（Disclaimer）,全部（All）,用户需要知道他们与人工智能交谈（Users need to know they talk to AI）,清晰地标记人工智能生成的内容,将人工智能呈现为人类,AI Assistant label,Fake human name without label,高
+93,人工智能互动（AI Interaction）,流媒体（Streaming）,全部（All）,等待全文很慢（Waiting for full text is slow）,按令牌流式传输文本响应令牌,显示加载旋转超过 10 秒,Typewriter effect,Spinner until 100% complete,中等
+94,空间 UI（Spatial UI）,凝视悬停（Gaze Hover）,视觉操作系统（VisionOS）,元素应在捏合前响应眼动追踪（Elements should respond to eye tracking before pinch）,缩放/突出显示外观元素,静态元件直到捏紧,hoverEffect(),onTap only,高
+95,空间 UI（Spatial UI）,深度分层（Depth Layering）,视觉操作系统（VisionOS）,UI 需要 Z-depth 将内容与环境分离（UI needs Z-depth to separate content from environment）,使用玻璃材质和z-offset,平坦的不透明面板阻挡视线,.glassBackgroundEffect(),bg-white,中等
+96,可持续发展（Sustainability）,Auto-Play 视频（Auto-Play Video）,网络（Web）,视频消耗大量数据和能源（Video consumes massive data and energy）,Click-to-play 或 off-screen 时暂停,Auto-play high-res 视频循环,playsInline muted preload='none',autoplay loop,中等
+97,可持续发展（Sustainability）,资产权重（Asset Weight）,网络（Web）,大量 3D/图像资产增加了碳足迹（Heavy 3D/Image assets increase carbon footprint）,压缩和延迟加载 3D 模型,加载 50MB 纹理,Draco compression,Raw .obj files,中等
+98,人工智能互动（AI Interaction）,反馈循环（Feedback Loop）,全部（All）,AI需要用户反馈来改进（AI needs user feedback to improve）,向上/向下重击或“再生”,仅静态输出,Feedback component,Read-only text,低
+99,无障碍（Accessibility）,运动灵敏度（Motion Sensitivity）,全部（All）,视差/Scroll-jacking 导致恶心（Parallax/Scroll-jacking causes nausea）,尊重prefers-reduced-motion,强制滚动效果,@media (prefers-reduced-motion),ScrollTrigger.create(),高

@@ -1,0 +1,97 @@
+No,Product Type,Keywords,Primary (Hex),Secondary (Hex),CTA (Hex),Background (Hex),Text (Hex),Border (Hex),Notes
+1,SaaS（通用）（SaaS (General)）,"萨斯将军（saas, general）",#2563EB,#3B82F6,#F97316,#F8FAFC,#1E293B,#E2E8F0,信任蓝色+强调对比（Trust blue + accent contrast）
+2,微型SaaS（Micro SaaS）,"微型、软件即服务（micro, saas）",#2563EB,#3B82F6,#F97316,#F8FAFC,#1E293B,#E2E8F0,充满活力的主色+留白（Vibrant primary + white space）
+3,E-commerce（E-commerce）,商业（commerce）,#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,品牌首要+成功绿色（Brand primary + success green）
+4,E-commerce 豪华（E-commerce Luxury）,"商业、奢侈品（commerce, luxury）",#1C1917,#44403C,#CA8A04,#FAFAF9,#0C0A09,#D6D3D1,优质的色彩+极简的口音（Premium colors + minimal accent）
+5,服务登陆页面（Service Landing Page）,"服务、登陆、页面（service, landing, page）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,品牌主色+信赖色（Brand primary + trust colors）
+6,B2B 服务（B2B Service）,"B2B、服务（b2b, service）",#0F172A,#334155,#0369A1,#F8FAFC,#020617,#E2E8F0,专业蓝+中性灰（Professional blue + neutral grey）
+7,财务仪表板（Financial Dashboard）,"财务、仪表板（financial, dashboard）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,深色背景 + 红/绿警报 + 信任蓝（Dark bg + red/green alerts + trust blue）
+8,分析仪表板（Analytics Dashboard）,"分析、仪表板（analytics, dashboard）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,冷色→热渐变+中性灰（Cool→Hot gradients + neutral grey）
+9,医疗保健应用程序（Healthcare App）,"医疗保健、应用程序（healthcare, app）",#0891B2,#22D3EE,#059669,#ECFEFF,#164E63,#A5F3FC,平静蓝+健康绿+信任（Calm blue + health green + trust）
+10,教育应用程序（Educational App）,"教育、应用程序（educational, app）",#4F46E5,#818CF8,#F97316,#EEF2FF,#1E1B4B,#C7D2FE,俏皮的色彩+清晰的层次（Playful colors + clear hierarchy）
+11,创意机构（Creative Agency）,"创意、代理（creative, agency）",#EC4899,#F472B6,#06B6D4,#FDF2F8,#831843,#FBCFE8,大胆的初选+艺术自由（Bold primaries + artistic freedom）
+12,作品集/个人（Portfolio/Personal）,"投资组合、个人（portfolio, personal）",#18181B,#3F3F46,#2563EB,#FAFAFA,#09090B,#E4E4E7,品牌主理+艺术诠释（Brand primary + artistic interpretation）
+13,游戏（Gaming）,游戏（gaming）,#7C3AED,#A78BFA,#F43F5E,#0F0F23,#E2E8F0,#4C1D95,活力+霓虹灯+沉浸式色彩（Vibrant + neon + immersive colors）
+14,政府/公共服务（Government/Public Service）,"政府、公共、服务（government, public, service）",#0F172A,#334155,#0369A1,#F8FAFC,#020617,#E2E8F0,专业蓝+高对比度（Professional blue + high contrast）
+15,金融科技/加密货币（Fintech/Crypto）,"金融科技、加密货币（fintech, crypto）",#F59E0B,#FBBF24,#8B5CF6,#0F172A,#F8FAFC,#334155,深色科技色+信任+充满活力的口音（Dark tech colors + trust + vibrant accents）
+16,社交媒体应用程序（Social Media App）,"社交、媒体、应用程序（social, media, app）",#2563EB,#60A5FA,#F43F5E,#F8FAFC,#1E293B,#DBEAFE,充满活力+订婚的颜色（Vibrant + engagement colors）
+17 号,生产力工具（Productivity Tool）,"生产力, 工具（productivity, tool）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,层次清晰+功能性色彩（Clear hierarchy + functional colors）
+18,设计系统/组件库（Design System/Component Library）,"设计、系统、组件、库（design, system, component, library）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,层次清晰+code-like结构（Clear hierarchy + code-like structure）
+19,人工智能/聊天机器人平台（AI/Chatbot Platform）,"聊天机器人、平台（chatbot, platform）",#7C3AED,#A78BFA,#06B6D4,#FAF5FF,#1E1B4B,#DDD6FE,中性+AI紫（#6366F1）（Neutral + AI Purple (#6366F1)）
+20,NFT/Web3平台（NFT/Web3 Platform）,"nft、web3、平台（nft, web3, platform）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,深色 + 霓虹色 + 金色 (#FFD700)（Dark + Neon + Gold (#FFD700)）
+21,创作者经济平台（Creator Economy Platform）,"创造者、经济、平台（creator, economy, platform）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,充满活力+品牌色彩（Vibrant + Brand colors）
+22,可持续发展/ESG 平台（Sustainability/ESG Platform）,"可持续发展、ESG、平台（sustainability, esg, platform）",#7C3AED,#A78BFA,#06B6D4,#FAF5FF,#1E1B4B,#DDD6FE,绿色（#228B22）+大地色调（Green (#228B22) + Earth tones）
+23,远程工作/协作工具（Remote Work/Collaboration Tool）,"远程、工作、协作、工具（remote, work, collaboration, tool）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,沉稳蓝+中性灰（Calm Blue + Neutral grey）
+24,心理健康应用程序（Mental Health App）,"心理、健康、应用（mental, health, app）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,平静的粉彩 + 信任的色彩（Calm Pastels + Trust colors）
+25,宠物科技应用程序（Pet Tech App）,"宠物、科技、应用（pet, tech, app）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,俏皮+暖色调（Playful + Warm colors）
+26,智能家居/物联网仪表板（Smart Home/IoT Dashboard）,"智能、家居、物联网、仪表板（smart, home, iot, dashboard）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,深色 + 状态指示灯颜色（Dark + Status indicator colors）
+27,电动汽车/充电生态系统（EV/Charging Ecosystem）,"充电、生态系统（charging, ecosystem）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,电光蓝(#009CD1)+绿色（Electric Blue (#009CD1) + Green）
+28,订阅盒服务（Subscription Box Service）,"订阅、盒子、服务（subscription, box, service）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,品牌+兴奋的色彩（Brand + Excitement colors）
+29,播客平台（Podcast Platform）,"播客、平台（podcast, platform）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,深色 + 音频波形强调（Dark + Audio waveform accents）
+30,约会应用程序（Dating App）,"约会、应用程序（dating, app）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,温暖+浪漫（粉色/红色渐变）（Warm + Romantic (Pink/Red gradients)）
+31,Micro-Credentials/Badges平台（Micro-Credentials/Badges Platform）,"微型、证书、徽章、平台（micro, credentials, badges, platform）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,信任蓝+金（#FFD700）（Trust Blue + Gold (#FFD700)）
+32,知识库/文档（Knowledge Base/Documentation）,"知识、基础、文档（knowledge, base, documentation）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,清晰的层次结构+最少的颜色（Clean hierarchy + minimal color）
+33,超本地化服务（Hyperlocal Services）,"超本地化、服务（hyperlocal, services）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,位置标记 + 信任颜色（Location markers + Trust colors）
+34,美容/水疗/保健服务（Beauty/Spa/Wellness Service）,"美容、水疗、保健、服务（beauty, spa, wellness, service）",#10B981,#34D399,#8B5CF6,#ECFDF5,#064E3B,#A7F3D0,柔和的粉彩（粉色 #FFB6C1 鼠尾草 #90EE90）+ 奶油色 + 金色点缀（Soft pastels (Pink #FFB6C1 Sage #90EE90) + Cream + Gold accents）
+35,豪华/高端品牌（Luxury/Premium Brand）,"奢华、优质、品牌（luxury, premium, brand）",#1C1917,#44403C,#CA8A04,#FAFAF9,#0C0A09,#D6D3D1,黑色 + 金色 (#FFD700) + 白色 + 简约口音（Black + Gold (#FFD700) + White + Minimal accent）
+36,餐厅/餐饮服务（Restaurant/Food Service）,"餐厅, 食物, 服务（restaurant, food, service）",#DC2626,#F87171,#CA8A04,#FEF2F2,#450A0A,#FECACA,暖色（橙红棕）+令人胃口大开的图像（Warm colors (Orange Red Brown) + appetizing imagery）
+37,健身/健身房应用程序（Fitness/Gym App）,"健身，健身房，应用程序（fitness, gym, app）",#DC2626,#F87171,#16A34A,#FEF2F2,#1F2937,#FECACA,活力四射（橙#FF6B35电蓝色）+暗背景（Energetic (Orange #FF6B35 Electric Blue) + Dark bg）
+38,房地产/物业（Real Estate/Property）,"不动产、不动产、财产（real, estate, property）",#0F766E,#14B8A6,#0369A1,#F0FDFA,#134E4A,#99F6E4,信任蓝 (#0077B6) + 金色点缀 + 白色（Trust Blue (#0077B6) + Gold accents + White）
+39,旅行社（Travel/Tourism Agency）,"旅游、旅游、代理（travel, tourism, agency）",#EC4899,#F472B6,#06B6D4,#FDF2F8,#831843,#FBCFE8,充满活力的目的地色彩+天蓝色+温暖的色调（Vibrant destination colors + Sky Blue + Warm accents）
+40,酒店/招待（Hotel/Hospitality）,"酒店、接待（hotel, hospitality）",#1E3A8A,#3B82F6,#CA8A04,#F8FAFC,#1E40AF,#BFDBFE,温暖的中性色 + 金色 (#D4AF37) + 品牌口音（Warm neutrals + Gold (#D4AF37) + Brand accent）
+41,婚礼/活动策划（Wedding/Event Planning）,"婚礼、活动、策划（wedding, event, planning）",#7C3AED,#A78BFA,#F97316,#FAF5FF,#4C1D95,#DDD6FE,柔粉色（#FFD6E0）+金色+奶油色+鼠尾草（Soft Pink (#FFD6E0) + Gold + Cream + Sage）
+42,法律服务（Legal Services）,"法律、服务（legal, services）",#1E3A8A,#1E40AF,#B45309,#F8FAFC,#0F172A,#CBD5E1,藏青色(#1E3A5F)+金色+白色（Navy Blue (#1E3A5F) + Gold + White）
+43,保险平台（Insurance Platform）,"保险、平台（insurance, platform）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,信任蓝色（#0066CC）+绿色（安全）+中性（Trust Blue (#0066CC) + Green (security) + Neutral）
+44,银行/传统金融（Banking/Traditional Finance）,"银行、传统、金融（banking, traditional, finance）",#0F766E,#14B8A6,#0369A1,#F0FDFA,#134E4A,#99F6E4,海军蓝 (#0A1628) + 信任蓝 + 金色配饰（Navy (#0A1628) + Trust Blue + Gold accents）
+45,在线课程/E-learning（Online Course/E-learning）,"在线、课程、学习（online, course, learning）",#0D9488,#2DD4BF,#EA580C,#F0FDFA,#134E4A,#5EEAD4,充满活力的学习色+进步绿（Vibrant learning colors + Progress green）
+46,Non-profit/Charity（Non-profit/Charity）,"非、营利、慈善（non, profit, charity）",#0891B2,#22D3EE,#F97316,#ECFEFF,#164E63,#A5F3FC,Cause-related 颜色+信任+温暖（Cause-related colors + Trust + Warm）
+47,音乐流媒体（Music Streaming）,"音乐、流媒体（music, streaming）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,深色 (#121212) + 充满活力的色调 + 专辑艺术颜色（Dark (#121212) + Vibrant accents + Album art colors）
+48,视频流/OTT（Video Streaming/OTT）,"视频、流媒体、ott（video, streaming, ott）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,深色背景 + 内容海报颜色 + 品牌口音（Dark bg + Content poster colors + Brand accent）
+49,工作委员会/招聘（Job Board/Recruitment）,"工作、董事会、招聘（job, board, recruitment）",#0F172A,#334155,#0369A1,#F8FAFC,#020617,#E2E8F0,专业蓝+成功绿+中性（Professional Blue + Success Green + Neutral）
+50,市场（P2P）（Marketplace (P2P)）,"市场，p2p（marketplace, p2p）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,信任颜色+类别颜色+成功绿色（Trust colors + Category colors + Success green）
+51,物流/配送（Logistics/Delivery）,"物流、配送（logistics, delivery）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,蓝色（#2563EB）+橙色（跟踪）+绿色（已发送）（Blue (#2563EB) + Orange (tracking) + Green (delivered)）
+52,农业/农业技术（Agriculture/Farm Tech）,"农业、农场、科技（agriculture, farm, tech）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,大地绿(#4A7C23)+棕色+天蓝色（Earth Green (#4A7C23) + Brown + Sky Blue）
+53,建筑/建筑（Construction/Architecture）,"建筑、建筑（construction, architecture）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,灰色（#4A4A4A）+橙色（安全）+蓝图蓝（Grey (#4A4A4A) + Orange (safety) + Blueprint Blue）
+54,汽车/汽车经销商（Automotive/Car Dealership）,"汽车、汽车、经销店（automotive, car, dealership）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,品牌颜色+金属色调+深色/浅色（Brand colors + Metallic accents + Dark/Light）
+55,摄影工作室（Photography Studio）,"摄影、工作室（photography, studio）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,黑+白+简约（Black + White + Minimal accent）
+56,联合办公空间（Coworking Space）,"联合办公、空间（coworking, space）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,活力色彩+木色调+品牌特色（Energetic colors + Wood tones + Brand accent）
+57,清洁服务（Cleaning Service）,"清洁、服务（cleaning, service）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,清新蓝（#00B4D8）+洁白+绿色（Fresh Blue (#00B4D8) + Clean White + Green）
+58,家庭服务（水管工/电工）（Home Services (Plumber/Electrician)）,"家庭、服务、水管工、电工（home, services, plumber, electrician）",#0F172A,#334155,#0369A1,#F8FAFC,#020617,#E2E8F0,信任蓝+安全橙+专业灰（Trust Blue + Safety Orange + Professional grey）
+59,儿童保育/日托（Childcare/Daycare）,"儿童保育、日托（childcare, daycare）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,俏皮的粉彩 + 安全的色彩 + 温暖的色调（Playful pastels + Safe colors + Warm accents）
+60,高级护理/老年人（Senior Care/Elderly）,"老年人, 护理, 老年人（senior, care, elderly）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,平静的蓝色+温暖的中性色+大文字（Calm Blue + Warm neutrals + Large text）
+61,医疗诊所（Medical Clinic）,"医疗、诊所（medical, clinic）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,医疗蓝（#0077B6）+信任白+冷静绿（Medical Blue (#0077B6) + Trust White + Calm Green）
+62,药房/药店（Pharmacy/Drug Store）,"药房, 药品, 商店（pharmacy, drug, store）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,药房绿+信赖蓝+洁净白（Pharmacy Green + Trust Blue + Clean White）
+63,牙科诊所（Dental Practice）,"牙科, 实践（dental, practice）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,清新蓝+白色+微笑黄口音（Fresh Blue + White + Smile Yellow accent）
+64,兽医诊所（Veterinary Clinic）,"兽医, 诊所（veterinary, clinic）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,关怀蓝+Pet-friendly颜色+温暖色调（Caring Blue + Pet-friendly colors + Warm accents）
+65,花店/植物店（Florist/Plant Shop）,"花店, 植物, 商店（florist, plant, shop）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,自然绿色+花粉/紫色+大地色调（Natural Green + Floral pinks/purples + Earth tones）
+66,面包店/咖啡厅（Bakery/Cafe）,"面包店、咖啡馆（bakery, cafe）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,暖棕色+奶油色+开胃口音（Warm Brown + Cream + Appetizing accents）
+67,咖啡厅（Coffee Shop）,"咖啡, 商店（coffee, shop）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,咖啡棕 (#6F4E37) + 奶油色 + 暖色调（Coffee Brown (#6F4E37) + Cream + Warm accents）
+68,啤酒厂/酒庄（Brewery/Winery）,"酿酒厂，酿酒厂（brewery, winery）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,深琥珀色/酒红色+金色+工艺美学（Deep amber/burgundy + Gold + Craft aesthetic）
+69,航空公司（Airline）,航空公司（airline）,#7C3AED,#A78BFA,#06B6D4,#FAF5FF,#1E1B4B,#DDD6FE,天蓝色 + 品牌颜色 + 值得信赖的点缀（Sky Blue + Brand colors + Trust accents）
+70,新闻/媒体平台（News/Media Platform）,"新闻、媒体、平台（news, media, platform）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,品牌色+高对比度+类别色（Brand colors + High contrast + Category colors）
+71,杂志/博客（Magazine/Blog）,"杂志、博客（magazine, blog）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,编辑颜色+品牌主色+干净的白色（Editorial colors + Brand primary + Clean white）
+72,自由职业者平台（Freelancer Platform）,"自由职业者、平台（freelancer, platform）",#0F172A,#334155,#0369A1,#F8FAFC,#020617,#E2E8F0,专业蓝+成功绿+中性（Professional Blue + Success Green + Neutral）
+73,咨询公司（Consulting Firm）,"咨询、公司（consulting, firm）",#0F172A,#334155,#0369A1,#F8FAFC,#020617,#E2E8F0,海军蓝+金色+专业灰（Navy + Gold + Professional grey）
+74,营销机构（Marketing Agency）,"营销、代理（marketing, agency）",#EC4899,#F472B6,#06B6D4,#FDF2F8,#831843,#FBCFE8,大胆的品牌色彩+创意自由（Bold brand colors + Creative freedom）
+75,活动管理（Event Management）,"事件、管理（event, management）",#7C3AED,#A78BFA,#F97316,#FAF5FF,#4C1D95,#DDD6FE,活动主题色+兴奋的口音（Event theme colors + Excitement accents）
+76,会议/网络研讨会平台（Conference/Webinar Platform）,"会议、网络研讨会、平台（conference, webinar, platform）",#0F172A,#334155,#0369A1,#F8FAFC,#020617,#E2E8F0,专业蓝+视频口音+品牌（Professional Blue + Video accent + Brand）
+77,会员/社区（Membership/Community）,"会员制、社区（membership, community）",#7C3AED,#A78BFA,#F97316,#FAF5FF,#4C1D95,#DDD6FE,社区品牌颜色+参与口音（Community brand colors + Engagement accents）
+78,通讯平台（Newsletter Platform）,"通讯、平台（newsletter, platform）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,品牌主色+干净白+CTA口音（Brand primary + Clean white + CTA accent）
+79,数字产品/下载（Digital Products/Downloads）,"数字、产品、下载（digital, products, downloads）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,产品类别颜色+品牌+成功绿色（Product category colors + Brand + Success green）
+80,教会/宗教组织（Church/Religious Organization）,"教会、宗教、组织（church, religious, organization）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,暖金+深紫/蓝+白色（Warm Gold + Deep Purple/Blue + White）
+81,运动队/俱乐部（Sports Team/Club）,"体育、团队、俱乐部（sports, team, club）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,团队颜色+活力口音（Team colors + Energetic accents）
+82,博物馆/画廊（Museum/Gallery）,"博物馆、画廊（museum, gallery）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,Art-appropriate 中性色 + 展览口音（Art-appropriate neutrals + Exhibition accents）
+83,剧院/电影院（Theater/Cinema）,"剧院、电影院（theater, cinema）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,深色+聚光灯+金色（Dark + Spotlight accents + Gold）
+84,语言学习应用程序（Language Learning App）,"语言、学习、应用程序（language, learning, app）",#0D9488,#2DD4BF,#EA580C,#F0FDFA,#134E4A,#5EEAD4,俏皮的颜色+进度指示器+国旗（Playful colors + Progress indicators + Country flags）
+85,编码训练营（Coding Bootcamp）,"编码、训练营（coding, bootcamp）",#3B82F6,#60A5FA,#F97316,#F8FAFC,#1E293B,#E2E8F0,代码编辑器颜色+品牌+成功绿色（Code editor colors + Brand + Success green）
+86,网络安全平台（Cybersecurity Platform）,"网络安全、安全、网络、黑客（cybersecurity, security, cyber, hacker）",#00FF41,#0D0D0D,#00FF41,#000000,#E0E0E0,#1F1F1F,矩阵绿+深海黑+终端手感（Matrix Green + Deep Black + Terminal feel）
+87,开发者工具/IDE（Developer Tool / IDE）,"开发人员、工具、IDE、代码、开发（developer, tool, ide, code, dev）",#3B82F6,#1E293B,#2563EB,#0F172A,#F1F5F9,#334155,深色语法主题颜色+蓝色焦点（Dark syntax theme colors + Blue focus）
+88,生物技术/生命科学（Biotech / Life Sciences）,"生物技术、科学、生物学、医学（biotech, science, biology, medical）",#0EA5E9,#0284C7,#10B981,#F8FAFC,#0F172A,#E2E8F0,无菌白+DNA蓝+生命绿（Sterile White + DNA Blue + Life Green）
+89,航天技术/航空航天（Space Tech / Aerospace）,"太空、航天、科技、未来（space, aerospace, tech, futuristic）",#FFFFFF,#94A3B8,#3B82F6,#0B0B10,#F8FAFC,#1E293B,深空黑+星空白+金属色（Deep Space Black + Star White + Metallic）
+90,建筑/室内（Architecture / Interior）,"建筑、室内、设计、豪华（architecture, interior, design, luxury）",#171717,#404040,#D4AF37,#FFFFFF,#171717,#E5E5E5,单色+金色点缀+高意象（Monochrome + Gold Accent + High Imagery）
+91,量子计算（Quantum Computing）,"量子、量子比特、技术（quantum, qubit, tech）",#00FFFF,#7B61FF,#FF00FF,#050510,#E0E0FF,#333344,干涉图案+霓虹灯+深暗（Interference patterns + Neon + Deep Dark）
+92,生物黑客/长寿（Biohacking / Longevity）,"生物、健康、科学（bio, health, science）",#FF4D4D,#4D94FF,#00E676,#F5F5F7,#1C1C1E,#E5E5EA,生物红/蓝+临床白（Biological red/blue + Clinical white）
+93,自治系统（Autonomous Systems）,"无人机、机器人、舰队（drone, robot, fleet）",#00FF41,#008F11,#FF3333,#0D1117,#E6EDF3,#30363D,终端绿+战术暗（Terminal Green + Tactical Dark）
+94,生成人工智能艺术（Generative AI Art）,"艺术、gen-ai、创意（art, gen-ai, creative）",#111111,#333333,#FFFFFF,#FAFAFA,#000000,#E5E5E5,画布中性 + 高对比度（Canvas Neutral + High Contrast）
+95,空间/视觉操作系统（Spatial / Vision OS）,"空间、玻璃、视觉（spatial, glass, vision）",#FFFFFF,#E5E5E5,#007AFF,#888888,#000000,#FFFFFF,玻璃不透明度 20% + 系统蓝（Glass opacity 20% + System Blue）
+96,气候技术（Climate Tech）,"气候、绿色、能源（climate, green, energy）",#2E8B57,#87CEEB,#FFD700,#F0FFF4,#1A3320,#C6E6C6,自然绿+太阳黄+空气蓝（Nature Green + Solar Yellow + Air Blue）
